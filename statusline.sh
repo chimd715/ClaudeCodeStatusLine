@@ -586,4 +586,7 @@ fi
 printf "%b\n%b\n%b" "$line1" "$line2" "$line3"
 [ -n "$memo_lines" ] && printf "%b" "$memo_lines"
 
+# Bottom row: current session id
+[ -n "$session_id" ] && printf "\n%b" "${dim}${session_id}${reset}"
+
 exit 0
